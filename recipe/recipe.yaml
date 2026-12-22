@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: duckargs
-  version: 1.5.1
+  version: "1.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/eriknyquist/duckargs/archive/v${{ version }}.tar.gz
-  sha256: eb12846b57f64114aa9fe222197e7b51f15363d81be2ffa7be9ebffb691fa4b8
+  sha256: b254f63fab659bc674c2c15202e61e65d9d466d030dc98f38817f5e69eb8b7d3
 
 build:
   number: 0
