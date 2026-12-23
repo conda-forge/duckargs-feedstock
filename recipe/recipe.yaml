@@ -26,7 +26,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools
+    - setuptools >=77.0
   run:
     - python >=${{ python_min }}
 
@@ -44,9 +44,9 @@ tests:
         - pytest
         - python ${{ python_min }}.*
     script:
-      - duckargs --help
-      - duckargs-c --help
-      - duckargs-python --help
+      - duckargs -h
+      - duckargs-c -h
+      - duckargs-python -h
       - pytest -vvv --capture=tee-sys -k "not test_readme_example" tests
 
 about:
